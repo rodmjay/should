@@ -254,6 +254,7 @@
    ["The law comes first", "Every business and system follows the law, above even your other values, and never trades it for speed or money. Compliance Officer keeps a list of the laws that apply to each business and checks a launch against it. Legal Advisor flags what needs a real lawyer."],
    ["Dates only for real deadlines", "Your calendar holds what has to happen on a day: appointments, deadlines. Nothing else."],
    ["Agents do the waiting", "Waiting on a reply, a refund or a package is the agents' job, and you can see the list anytime."],
+   ["One agent asks you", "Only your chief of staff brings you questions. Every other agent notes what it's blocked on, passes it along and keeps working, so no prompt sits unanswered on a computer you're away from."],
    ["Fewer, better", "A short list you'll finish beats a long one you won't. Fewer things in flight at once."],
    ["Rest is part of the system", "Sundays are for rest. The staff plans around it."],
   ],

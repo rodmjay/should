@@ -12,3 +12,4 @@ jobs:
         with:
           node-version: 22
       - run: node ds/check-i18n.mjs --dict i18n/en.js --dict i18n/es.js --html index.html
+      - run: node ds/check-i18n.mjs --dict pitch-deck/i18n/en.js --dict pitch-deck/i18n/es.js --html pitch-deck/index.html

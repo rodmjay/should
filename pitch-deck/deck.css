@@ -1,0 +1,7 @@
+.deck-head{padding-top:max(16px,env(safe-area-inset-top,0px))}
+.deck-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.deck-back{display:inline-flex;align-items:center;min-height:48px;color:var(--md-sys-color-primary)}
+.deck-head h1{margin:16px 0 8px;font-family:"Fraunces Variable",var(--md-ref-typeface-brand)}
+.deck-actions{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 24px}
+.deck{list-style:none;margin:0 0 48px;padding:0;display:grid;gap:16px}
+.deck img{display:block;width:100%;height:auto;border:1px solid var(--md-sys-color-outline-variant);border-radius:var(--md-sys-shape-corner-medium)}

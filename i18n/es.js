@@ -255,6 +255,7 @@
    ["Fechas solo para plazos reales", "Su calendario tiene lo que debe pasar en un día específico: citas y plazos. Nada más."],
    ["Los agentes se encargan de esperar", "Esperar una respuesta, un reembolso o un paquete es trabajo de los agentes, y usted puede ver la lista cuando quiera."],
    ["Un solo agente le pregunta", "Solo su jefe de gabinete le trae preguntas. Los demás agentes anotan lo que los detiene, lo pasan y siguen trabajando, para que ninguna solicitud quede sin respuesta en una computadora de la que usted está lejos."],
+   ["Las rutinas mejoran, con su visto bueno", "Cada semana el equipo revisa cómo le fue a sus rutinas: qué corrió, qué falló, cuánto costó y cuántas veces tuvo que preguntarle algo. Si un cambio ayudaría, usted recibe una sola pregunta corta con la edición exacta. Nada cambia sin su visto bueno, cada cambio se mide después y se deshace si no sirvió, y las rutinas que manejan dinero, seguridad o mensajes a otras personas nunca se tocan."],
    ["Menos, pero mejor", "Una lista corta que va a terminar vale más que una larga que no. Menos cosas en marcha a la vez."],
    ["El descanso es parte del sistema", "Los domingos son para descansar. El equipo planifica en función de eso."],
   ],
